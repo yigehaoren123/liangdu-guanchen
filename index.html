@@ -157,8 +157,7 @@ body {
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(180deg, rgba(10, 30, 34, 0.7) 0%, rgba(15, 46, 53, 0.5) 40%, rgba(15, 46, 53, 0.75) 70%, rgba(10, 30, 34, 0.95) 100%),
-    radial-gradient(ellipse 60% 50% at 50% 20%, rgba(201, 169, 110, 0.1) 0%, transparent 60%);
+    linear-gradient(180deg, rgba(10, 30, 34, 0.5) 0%, rgba(15, 46, 53, 0.3) 30%, rgba(15, 46, 53, 0.6) 60%, rgba(10, 30, 34, 0.92) 100%);
   pointer-events: none;
 }
 .hero-mountain {
@@ -213,14 +212,55 @@ body {
   opacity: 0.75;
   margin-bottom: 0.5rem;
 }
-.hero-desc {
-  font-size: clamp(0.9rem, 1.2vw, 1.1rem);
+.hero-quote {
+  font-size: clamp(0.95rem, 1.3vw, 1.2rem);
   font-weight: 300;
-  opacity: 0.45;
-  letter-spacing: 0.1em;
-  max-width: 500px;
-  margin: 2rem auto 3rem;
-  line-height: 1.8;
+  opacity: 0.6;
+  line-height: 2;
+  margin: 2rem auto 0;
+  max-width: 480px;
+}
+.hero-stats {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  margin: 3rem auto;
+}
+.hero-stat {
+  text-align: center;
+}
+.hero-stat-nb {
+  display: block;
+  font-family: 'Noto Serif SC', serif;
+  font-size: clamp(1.6rem, 2.2vw, 2.2rem);
+  font-weight: 700;
+  color: #c9a96e;
+  line-height: 1.2;
+}
+.hero-stat-nb small {
+  font-size: 0.6em;
+  font-weight: 300;
+  font-family: 'Noto Sans SC', sans-serif;
+  opacity: 0.7;
+}
+.hero-stat-label {
+  display: block;
+  font-size: 0.65rem;
+  letter-spacing: 0.15em;
+  opacity: 0.4;
+  margin-top: 0.3rem;
+}
+.hero-stat-divider {
+  width: 1px;
+  height: 2.5rem;
+  background: rgba(248, 246, 241, 0.1);
+}
+.hero-actions {
+  display: flex;
+  gap: 1.2rem;
+  justify-content: center;
+  flex-wrap: wrap;
 }
 .hero-cta {
   display: inline-flex;
@@ -242,6 +282,26 @@ body {
   background: #c9a96e;
   color: #0f2e35;
   border-color: #c9a96e;
+}
+.hero-cta-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.8rem;
+  border: 1px solid rgba(248, 246, 241, 0.15);
+  padding: 1rem 2.8rem;
+  border-radius: 50px;
+  font-size: 0.85rem;
+  letter-spacing: 0.12em;
+  color: rgba(248, 246, 241, 0.6);
+  text-decoration: none;
+  transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+  font-family: inherit;
+  cursor: pointer;
+  background: transparent;
+}
+.hero-cta-secondary:hover {
+  border-color: rgba(248, 246, 241, 0.3);
+  color: #f8f6f1;
 }
 .hero-scroll {
   position: absolute;
@@ -752,15 +812,41 @@ body {
   <div class="hero-fog"></div>
 
   <div class="hero-content">
-    <div class="hero-kicker" style="opacity:0; animation:fadeIn 1s 0.5s forwards">LIANGDU · GUANCHEN</div>
+    <div class="hero-kicker" style="opacity:0; animation:fadeIn 1s 0.5s forwards">中国 · 凉都 · 避暑府邸</div>
     <h1 class="hero-title" style="opacity:0; animation:fadeIn 1.2s 0.8s forwards">
       凉都<span>观宸</span>
     </h1>
     <div class="hero-sub" style="opacity:0; animation:fadeIn 1s 1.2s forwards">于云端之上，重新定义山居</div>
-    <p class="hero-desc" style="opacity:0; animation:fadeIn 1s 1.6s forwards">
-      海拔 1800 米 · 全年均温 19°C · 森林覆盖率 86%
-    </p>
-    <a href="#contact" class="hero-cta" style="opacity:0; animation:fadeIn 1s 2s forwards">预约品鉴</a>
+
+    <!-- Magazine-style pull quote -->
+    <div class="hero-quote" style="opacity:0; animation:fadeIn 1s 1.6s forwards">
+      海拔 1800 米的山巅之上<br>
+      一座与自然共生的避暑府邸<br>
+      让生活，回归山水之间
+    </div>
+
+    <!-- Stats bar -->
+    <div class="hero-stats" style="opacity:0; animation:fadeIn 1s 2s forwards">
+      <div class="hero-stat">
+        <span class="hero-stat-nb">19°</span>
+        <span class="hero-stat-label">夏季均温</span>
+      </div>
+      <div class="hero-stat-divider"></div>
+      <div class="hero-stat">
+        <span class="hero-stat-nb">1800<small>m</small></span>
+        <span class="hero-stat-label">黄金海拔</span>
+      </div>
+      <div class="hero-stat-divider"></div>
+      <div class="hero-stat">
+        <span class="hero-stat-nb">86%</span>
+        <span class="hero-stat-label">森林覆盖</span>
+      </div>
+    </div>
+
+    <div class="hero-actions" style="opacity:0; animation:fadeIn 1s 2.4s forwards">
+      <a href="#contact" class="hero-cta">预约品鉴</a>
+      <a href="#features" class="hero-cta-secondary">了解更多</a>
+    </div>
   </div>
 
   <div class="hero-scroll">
