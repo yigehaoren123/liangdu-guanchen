@@ -327,6 +327,10 @@ body {
   0%, 100% { transform: translateX(-50%) translateY(0); }
   50% { transform: translateX(-50%) translateY(-8px); }
 }
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
 
 /* ============================================
    Section common
@@ -757,7 +761,7 @@ body {
   .reveal { opacity: 1; transform: none; transition: none; }
   .hero-scroll { animation: none; }
   .hero-content, .hero-mountain { transition: none !important; }
-  .hero-title, .hero-kicker, .hero-sub, .hero-desc, .hero-cta { animation: none !important; opacity: 1 !important; }
+  .hero-title, .hero-kicker, .hero-sub, .hero-quote, .hero-stats, .hero-actions, .hero-cta, .hero-cta-secondary { animation: none !important; opacity: 1 !important; }
   .feature-card:hover { transform: none; }
   .residence-card:hover { transform: none; }
 }
