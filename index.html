@@ -465,11 +465,27 @@ body {
 .gallery-item:nth-child(4) {
   grid-column: span 2;
 }
-.gallery-item svg {
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
   transition: transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
 }
-.gallery-item:hover svg {
+.gallery-item:hover img {
   transform: scale(1.05);
+}
+.gallery-label {
+  position: absolute;
+  bottom: 16px;
+  left: 16px;
+  padding: 6px 14px;
+  background: rgba(15, 46, 53, 0.6);
+  backdrop-filter: blur(8px);
+  color: rgba(248, 246, 241, 0.7);
+  font-size: 0.7rem;
+  letter-spacing: 0.15em;
+  border-radius: 20px;
+  border: 1px solid rgba(248, 246, 241, 0.08);
 }
 
 /* ============================================
@@ -875,164 +891,35 @@ body {
     <div class="section-kicker reveal">GALLERY · 视觉之旅</div>
     <h2 class="section-title reveal reveal-delay-1">身临其境</h2>
     <p class="section-desc reveal reveal-delay-2">
-      项目实景照片即将呈现，先以概念意境图管窥一二
+      找一处山水，安一个家
     </p>
   </div>
 
   <div class="gallery-grid">
-    <!-- 全景：山脉 × 建筑群 -->
+    <!-- 项目全景 -->
     <div class="gallery-item reveal">
-      <svg viewBox="0 0 600 560" fill="none" style="width:100%;height:100%;position:absolute;inset:0" xmlns="http://www.w3.org/2000/svg">
-        <defs>
-          <linearGradient id="sky1" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stop-color="#1a4a52" stop-opacity="0.6"/>
-            <stop offset="100%" stop-color="#0f2e35" stop-opacity="0.9"/>
-          </linearGradient>
-          <linearGradient id="fog1" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stop-color="#c9a96e" stop-opacity="0"/>
-            <stop offset="40%" stop-color="#c9a96e" stop-opacity="0.06"/>
-            <stop offset="100%" stop-color="#c9a96e" stop-opacity="0"/>
-          </linearGradient>
-        </defs>
-        <rect width="600" height="560" fill="url(#sky1)"/>
-        <!-- 远山 -->
-        <path d="M0 320L80 240L150 270L220 180L300 220L380 160L460 200L520 170L600 210L600 560L0 560Z" fill="rgba(201,169,110,0.08)"/>
-        <path d="M0 370L100 300L180 330L260 250L340 290L420 240L500 280L600 260L600 560L0 560Z" fill="rgba(248,246,241,0.04)"/>
-        <!-- 建筑群剪影 -->
-        <rect x="180" y="320" width="28" height="80" rx="2" fill="rgba(201,169,110,0.15)"/>
-        <rect x="215" y="290" width="35" height="110" rx="2" fill="rgba(248,246,241,0.08)"/>
-        <rect x="258" y="310" width="30" height="90" rx="2" fill="rgba(201,169,110,0.12)"/>
-        <rect x="296" y="280" width="40" height="120" rx="2" fill="rgba(248,246,241,0.1)"/>
-        <rect x="344" y="305" width="32" height="95" rx="2" fill="rgba(201,169,110,0.15)"/>
-        <rect x="384" y="330" width="25" height="70" rx="2" fill="rgba(248,246,241,0.06)"/>
-        <!-- 云雾 -->
-        <rect width="600" height="560" fill="url(#fog1)"/>
-        <!-- 星星 -->
-        <circle cx="80" cy="50" r="1" fill="rgba(248,246,241,0.3)"/>
-        <circle cx="200" cy="30" r="1.2" fill="rgba(248,246,241,0.4)"/>
-        <circle cx="350" cy="60" r="0.8" fill="rgba(248,246,241,0.25)"/>
-        <circle cx="480" cy="40" r="1" fill="rgba(248,246,241,0.3)"/>
-        <circle cx="550" cy="70" r="0.8" fill="rgba(248,246,241,0.2)"/>
-        <circle cx="140" cy="80" r="0.6" fill="rgba(248,246,241,0.2)"/>
-        <circle cx="420" cy="25" r="0.9" fill="rgba(248,246,241,0.35)"/>
-        <!-- 弯月 -->
-        <path d="M500 55A25 25 0 1 0 530 80A20 20 0 1 1 500 55Z" fill="rgba(201,169,110,0.2)"/>
-        <!-- 标签 -->
-        <rect x="20" y="520" width="80" height="24" rx="12" fill="rgba(201,169,110,0.15)"/>
-        <text x="60" y="536" text-anchor="middle" fill="rgba(248,246,241,0.5)" font-size="11" font-family="sans-serif" letter-spacing="2">项目全景</text>
-      </svg>
+      <img src="assets/images/optimized/01-panorama.jpg" alt="凉都观宸 · 项目全景" loading="lazy">
+      <div class="gallery-label">项目全景</div>
     </div>
     <!-- 建筑外观 -->
     <div class="gallery-item reveal reveal-delay-1">
-      <svg viewBox="0 0 280 280" fill="none" style="width:100%;height:100%;position:absolute;inset:0" xmlns="http://www.w3.org/2000/svg">
-        <rect width="280" height="280" fill="#0f2e35"/>
-        <rect x="0" y="0" width="280" height="280" fill="url(#fog1)"/>
-        <!-- 建筑主体 -->
-        <rect x="50" y="50" width="180" height="200" rx="3" fill="rgba(248,246,241,0.06)" stroke="rgba(201,169,110,0.12)" stroke-width="0.5"/>
-        <!-- 玻璃幕墙分割线（竖） -->
-        <line x1="95" y1="50" x2="95" y2="250" stroke="rgba(201,169,110,0.08)" stroke-width="0.5"/>
-        <line x1="140" y1="50" x2="140" y2="250" stroke="rgba(201,169,110,0.08)" stroke-width="0.5"/>
-        <line x1="185" y1="50" x2="185" y2="250" stroke="rgba(201,169,110,0.08)" stroke-width="0.5"/>
-        <!-- 水平分割线 -->
-        <line x1="50" y1="90" x2="230" y2="90" stroke="rgba(201,169,110,0.08)" stroke-width="0.5"/>
-        <line x1="50" y1="130" x2="230" y2="130" stroke="rgba(201,169,110,0.08)" stroke-width="0.5"/>
-        <line x1="50" y1="170" x2="230" y2="170" stroke="rgba(201,169,110,0.08)" stroke-width="0.5"/>
-        <line x1="50" y1="210" x2="230" y2="210" stroke="rgba(201,169,110,0.08)" stroke-width="0.5"/>
-        <!-- 金色点缀 -->
-        <rect x="50" y="50" width="180" height="3" fill="rgba(201,169,110,0.15)" rx="1"/>
-        <!-- 入口 -->
-        <rect x="110" y="210" width="60" height="40" rx="2" fill="rgba(201,169,110,0.1)"/>
-        <!-- 树木 -->
-        <circle cx="35" cy="220" r="12" fill="rgba(201,169,110,0.08)"/>
-        <circle cx="245" cy="210" r="15" fill="rgba(201,169,110,0.06)"/>
-        <!-- 标签 -->
-        <rect x="10" y="248" width="72" height="22" rx="11" fill="rgba(201,169,110,0.12)"/>
-        <text x="46" y="263" text-anchor="middle" fill="rgba(248,246,241,0.45)" font-size="10" font-family="sans-serif" letter-spacing="2">建筑外观</text>
-      </svg>
+      <img src="assets/images/optimized/02-exterior-b.jpg" alt="凉都观宸 · 建筑外观" loading="lazy">
+      <div class="gallery-label">建筑外观</div>
     </div>
     <!-- 室内空间 -->
     <div class="gallery-item reveal reveal-delay-2">
-      <svg viewBox="0 0 280 280" fill="none" style="width:100%;height:100%;position:absolute;inset:0" xmlns="http://www.w3.org/2000/svg">
-        <rect width="280" height="280" fill="#0f2e35"/>
-        <rect x="0" y="0" width="280" height="280" fill="url(#fog1)"/>
-        <!-- 墙面 -->
-        <rect x="30" y="30" width="220" height="195" rx="2" fill="rgba(248,246,241,0.05)"/>
-        <!-- 大落地窗 -->
-        <rect x="160" y="50" width="80" height="110" rx="2" fill="rgba(201,169,110,0.06)"/>
-        <!-- 窗外交错远山 -->
-        <path d="M160 160L180 120L200 140L220 110L240 130L240 160Z" fill="rgba(201,169,110,0.06)"/>
-        <!-- 窗框 -->
-        <rect x="160" y="50" width="80" height="110" rx="2" stroke="rgba(201,169,110,0.12)" stroke-width="0.5" fill="none"/>
-        <!-- 沙发 -->
-        <rect x="100" y="130" width="55" height="28" rx="3" fill="rgba(201,169,110,0.1)"/>
-        <!-- 小茶几 -->
-        <rect x="112" y="165" width="30" height="8" rx="2" fill="rgba(248,246,241,0.06)"/>
-        <!-- 吊灯线条 -->
-        <line x1="130" y1="40" x2="130" y2="60" stroke="rgba(201,169,110,0.1)" stroke-width="0.5"/>
-        <circle cx="130" cy="63" r="4" fill="none" stroke="rgba(201,169,110,0.1)" stroke-width="0.5"/>
-        <!-- 地板线条 -->
-        <line x1="30" y1="205" x2="250" y2="205" stroke="rgba(248,246,241,0.03)" stroke-width="0.5"/>
-        <line x1="30" y1="215" x2="250" y2="215" stroke="rgba(248,246,241,0.03)" stroke-width="0.5"/>
-        <!-- 标签 -->
-        <rect x="10" y="248" width="72" height="22" rx="11" fill="rgba(201,169,110,0.12)"/>
-        <text x="46" y="263" text-anchor="middle" fill="rgba(248,246,241,0.45)" font-size="10" font-family="sans-serif" letter-spacing="2">室内空间</text>
-      </svg>
+      <img src="assets/images/optimized/03-interior-b.jpg" alt="凉都观宸 · 室内空间" loading="lazy">
+      <div class="gallery-label">室内空间</div>
     </div>
     <!-- 景观园林 -->
     <div class="gallery-item reveal reveal-delay-1">
-      <svg viewBox="0 0 560 280" fill="none" style="width:100%;height:100%;position:absolute;inset:0" xmlns="http://www.w3.org/2000/svg">
-        <rect width="560" height="280" fill="#0f2e35"/>
-        <!-- 水面 -->
-        <path d="M0 200L560 200L560 280L0 280Z" fill="rgba(201,169,110,0.04)"/>
-        <!-- 水平波纹 -->
-        <path d="M0 215Q100 208 200 215T400 215T560 215" stroke="rgba(201,169,110,0.06)" stroke-width="0.5" fill="none"/>
-        <path d="M0 235Q120 228 240 235T480 235T560 235" stroke="rgba(201,169,110,0.04)" stroke-width="0.5" fill="none"/>
-        <!-- 远山 -->
-        <path d="M0 200L80 140L140 170L200 120L280 160L360 110L440 150L500 130L560 160L560 200Z" fill="rgba(201,169,110,0.06)"/>
-        <!-- 桥 -->
-        <path d="M240 200Q280 175 320 200" stroke="rgba(201,169,110,0.12)" stroke-width="1.5" fill="none"/>
-        <!-- 树1 -->
-        <circle cx="80" cy="185" r="20" fill="rgba(201,169,110,0.08)"/>
-        <rect x="78" y="200" width="4" height="12" fill="rgba(248,246,241,0.04)"/>
-        <!-- 树2 -->
-        <circle cx="450" cy="175" r="25" fill="rgba(201,169,110,0.06)"/>
-        <rect x="448" y="195" width="4" height="10" fill="rgba(248,246,241,0.04)"/>
-        <!-- 树3 -->
-        <circle cx="520" cy="190" r="15" fill="rgba(201,169,110,0.05)"/>
-        <!-- 亭子 -->
-        <path d="M370 195L385 170L400 195Z" stroke="rgba(201,169,110,0.1)" stroke-width="0.8" fill="none"/>
-        <line x1="385" y1="195" x2="385" y2="205" stroke="rgba(201,169,110,0.08)" stroke-width="0.5"/>
-        <!-- 标签 -->
-        <rect x="15" y="248" width="72" height="22" rx="11" fill="rgba(201,169,110,0.12)"/>
-        <text x="51" y="263" text-anchor="middle" fill="rgba(248,246,241,0.45)" font-size="10" font-family="sans-serif" letter-spacing="2">景观园林</text>
-      </svg>
+      <img src="assets/images/optimized/04-garden-b.jpg" alt="凉都观宸 · 景观园林" loading="lazy">
+      <div class="gallery-label">景观园林</div>
     </div>
     <!-- 周边生态 -->
     <div class="gallery-item reveal reveal-delay-2">
-      <svg viewBox="0 0 280 280" fill="none" style="width:100%;height:100%;position:absolute;inset:0" xmlns="http://www.w3.org/2000/svg">
-        <rect width="280" height="280" fill="#0f2e35"/>
-        <!-- 天空渐变 -->
-        <rect width="280" height="160" fill="url(#fog1)"/>
-        <!-- 远山层叠 -->
-        <path d="M0 180L60 120L120 150L180 100L240 130L280 110L280 280L0 280Z" fill="rgba(201,169,110,0.06)"/>
-        <path d="M0 210L80 160L160 190L220 150L280 170L280 280L0 280Z" fill="rgba(248,246,241,0.03)"/>
-        <!-- 瀑布 -->
-        <path d="M140 130Q142 150 140 170" stroke="rgba(201,169,110,0.1)" stroke-width="1.5" fill="none" stroke-dasharray="4 3"/>
-        <!-- 松树群 -->
-        <path d="M40 160L50 120L60 160Z" fill="rgba(201,169,110,0.08)"/>
-        <path d="M32 170L42 135L52 170Z" fill="rgba(248,246,241,0.04)"/>
-        <path d="M210 150L220 110L230 150Z" fill="rgba(201,169,110,0.07)"/>
-        <path d="M220 160L228 125L236 160Z" fill="rgba(248,246,241,0.03)"/>
-        <path d="M100 165L108 130L116 165Z" fill="rgba(201,169,110,0.06)"/>
-        <!-- 飞鸟 -->
-        <path d="M180 75Q185 70 190 75" stroke="rgba(248,246,241,0.15)" stroke-width="0.5" fill="none"/>
-        <path d="M195 65Q200 60 205 65" stroke="rgba(248,246,241,0.12)" stroke-width="0.5" fill="none"/>
-        <!-- 云雾带 -->
-        <ellipse cx="140" cy="130" rx="80" ry="6" fill="rgba(248,246,241,0.03)"/>
-        <!-- 标签 -->
-        <rect x="10" y="248" width="72" height="22" rx="11" fill="rgba(201,169,110,0.12)"/>
-        <text x="46" y="263" text-anchor="middle" fill="rgba(248,246,241,0.45)" font-size="10" font-family="sans-serif" letter-spacing="2">周边生态</text>
-      </svg>
+      <img src="assets/images/optimized/05-nature-b.jpg" alt="凉都观宸 · 周边生态" loading="lazy">
+      <div class="gallery-label">周边生态</div>
     </div>
   </div>
 </section>
